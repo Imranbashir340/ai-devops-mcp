@@ -1,0 +1,10 @@
+version: '3'
+
+services:
+  ai-agent:
+    build: ./ai-agent
+
+  mcp-server:
+    build: ./mcp-server
+    ports:
+      - "5000:5000"
